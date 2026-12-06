@@ -10,7 +10,7 @@ public class Personaje {
     }
 
     public int getFila() {
-        return 0;
+        return fila;
     }
 
     public void setFila(int fila) {
@@ -18,7 +18,7 @@ public class Personaje {
     }
 
     public int getColumna() {
-        return 0;
+        return columna;
     }
 
     public void setColumna(int columna) {
