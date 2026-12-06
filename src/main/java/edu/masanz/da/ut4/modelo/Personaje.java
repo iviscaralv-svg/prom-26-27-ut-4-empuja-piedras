@@ -1,8 +1,8 @@
 package edu.masanz.da.ut4.modelo;
 
 public class Personaje {
-
     public Personaje(int fila, int columna) {
+
     }
 
     public int getFila() {
