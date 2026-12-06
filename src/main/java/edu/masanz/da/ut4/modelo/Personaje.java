@@ -1,8 +1,12 @@
 package edu.masanz.da.ut4.modelo;
 
 public class Personaje {
-    public Personaje(int fila, int columna) {
+    int fila;
+    int columna;
 
+    public Personaje(int fila, int columna) {
+        this.fila = fila;
+        this.columna = columna;
     }
 
     public int getFila() {
@@ -10,6 +14,7 @@ public class Personaje {
     }
 
     public void setFila(int fila) {
+        this.fila = fila;
     }
 
     public int getColumna() {
@@ -17,5 +22,6 @@ public class Personaje {
     }
 
     public void setColumna(int columna) {
+        this.columna = columna;
     }
 }
